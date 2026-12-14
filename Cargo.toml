@@ -13,7 +13,7 @@ categories = ["command-line-utilities", "development-tools"]
 clap = { version = "4.4", features = ["derive"] }
 thiserror = "2.0"
 serde = { version = "1.0", features = ["derive"] }
-serde_json = "1.0"
+serde_json = "1.0.157"
 tokio = { version = "1.0", features = ["full"] }
 colored = "3.0"
 walkdir = "2.4"
