@@ -7,3 +7,5 @@ pub use commands::CommandHandler;
 pub use config::{EditorConfig, PackageJson, PrettierConfig};
 pub use error::InitiumError;
 pub use generators::{hooks::GitHooksGenerator, ConfigGenerator, ProjectType};
+
+use walkdir as _;
